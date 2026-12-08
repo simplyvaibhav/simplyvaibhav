@@ -1,4 +1,4 @@
-## Hi I'm Vaibhav Khatri 
+## Hi I'm Vaibhav Khatri
 Software Engineer | Full-Stack Developer | MERN Stack | AI Integration
 
 ## 🌐 Socials:
